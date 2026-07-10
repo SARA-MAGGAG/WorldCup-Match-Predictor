@@ -1,0 +1,15 @@
+# Donnees (a telecharger separement depuis Kaggle, voir README)
+data/
+*.csv
+archive.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
