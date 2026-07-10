@@ -47,4 +47,4 @@ Ou directement sur Kaggle : ajouter le dataset ci-dessus via "Add Data", puis ex
 
 ## Auteure
 
-Sara — Master Informatique et Mathématiques pour la Data Science, ENSA Khouribga
+Sara Maggag
